@@ -1100,5 +1100,33 @@
         "default": "dfp"
       }
     }
+  },
+  "bannerPlaceholder": {
+    "home": {
+      "default": {
+        "isEnabled": false
+      },
+      "middle": {
+        "isEnabled": true,
+        "placeholderHeight": 100
+      },
+      "top": {
+        "isEnabled": true,
+        "placeholderHeight": 100
+      }
+    },
+    "results": {
+      "default": {
+        "isEnabled": false
+      },
+      "middle": {
+        "isEnabled": true,
+        "placeholderHeight": 100
+      },
+      "top": {
+        "isEnabled": true,
+        "placeholderHeight": 100
+      }
+    }
   }
 }
